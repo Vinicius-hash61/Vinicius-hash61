@@ -1,5 +1,5 @@
 <h1 align="center">Vinicius Silva Elias</h1>
-<p align="center"><b>Engenharia de IA · Agentes · Automação · Dados</b><br>Belo Horizonte, MG 🇧🇷</p>
+<p align="center"><b>Engenharia de IA · Machine Learning · Agentes · Automação · Dados</b><br>Belo Horizonte, MG 🇧🇷</p>
 
 ---
 
@@ -12,6 +12,7 @@ Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de 
 ### O que eu faço
 
 - **Agentes e LLMs:** integração com OpenAI e Gemini via API, agentes com n8n e LangChain
+- **Machine Learning:** modelos com TensorFlow, PyTorch e scikit-learn, fine-tuning com LoRA, RAG com Chroma DB
 - **Automação e integrações:** APIs REST, webhooks, Google Apps Script, orquestração de fluxos
 - **Dados:** SQL, Python, Power BI/DAX, dashboards de acompanhamento
 - **Segurança:** laboratórios práticos de pentest e defesa (veja os repositórios abaixo)
@@ -19,19 +20,22 @@ Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de 
 ### Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,pandas,numpy,jupyter,js,ts,firebase,git,powerbi&theme=dark" />
+</p>
+<p>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=white" />
+  <img src="https://img.shields.io/badge/LoRA-FF6F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Fine--tuning-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-2E7D32?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Chroma_DB-E4572E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Machine_Learning-6A1B9A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white" />
 </p>
 
 ### Projetos públicos

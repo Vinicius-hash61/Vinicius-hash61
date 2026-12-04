@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Vinicius-hash61/Vinicius-hash61/main/assets/matrix-banner.svg?v=2" width="100%" alt="Vinicius Silva Elias" />
+  <img src="https://raw.githubusercontent.com/Vinicius-hash61/Vinicius-hash61/50cf0a9/assets/matrix-banner.svg" width="100%" alt="Vinicius Silva Elias" />
 </p>
 
 <p align="center">

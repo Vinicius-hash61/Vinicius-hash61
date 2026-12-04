@@ -20,7 +20,7 @@ Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de 
 ### Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,pandas,numpy,jupyter,js,ts,firebase,git,powerbi&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,js,ts,firebase,git&theme=dark" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
@@ -33,6 +33,10 @@ Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de 
   <img src="https://img.shields.io/badge/RAG-2E7D32?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Chroma_DB-E4572E?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Machine_Learning-6A1B9A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" />
   <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" />

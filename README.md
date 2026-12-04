@@ -8,15 +8,25 @@
 
 <p align="center">Belo Horizonte, MG 🇧🇷</p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Vinicius-hash61/Vinicius-hash61/2d48a76/assets/divider.svg" width="100%" alt="" />
+</p>
 
-### Sobre
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&color=ff8c00&height=50&section=header&text=Sobre&fontSize=30&fontColor=ff8c00&animation=twinkling&fontAlignY=50" alt="Sobre" />
+</p>
 
 Construo soluções de IA e automação que resolvem problemas reais de operação financeira: agentes com LLMs, fluxos complexos, integrações via API e webhooks, e ferramentas internas que viram rotina de equipe.
 
 Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de negócio. Hoje uso isso para construir a tecnologia, e não só para usá-la.
 
-### O que eu faço
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Vinicius-hash61/Vinicius-hash61/2d48a76/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&color=ff8c00&height=50&section=header&text=O%20que%20eu%20fa%C3%A7o&fontSize=30&fontColor=ff8c00&animation=twinkling&fontAlignY=50" alt="O que eu faço" />
+</p>
 
 - **Agentes e LLMs:** integração com OpenAI e Gemini via API, agentes com n8n e LangChain
 - **Machine Learning:** modelos com TensorFlow, PyTorch e scikit-learn, fine-tuning com LoRA, RAG com Chroma DB
@@ -24,12 +34,18 @@ Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de 
 - **Dados:** SQL, Python, Power BI/DAX, dashboards de acompanhamento
 - **Segurança:** laboratórios práticos de pentest e defesa (veja os repositórios abaixo)
 
-### Stack
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Vinicius-hash61/Vinicius-hash61/2d48a76/assets/divider.svg" width="100%" alt="" />
+</p>
 
-<p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&color=ff8c00&height=50&section=header&text=Stack&fontSize=30&fontColor=ff8c00&animation=twinkling&fontAlignY=50" alt="Stack" />
+</p>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,js,ts,firebase,git&theme=dark" />
 </p>
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/OpenAI-0d1117?style=for-the-badge&logo=openai&logoColor=ff8c00&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/Gemini-0d1117?style=for-the-badge&logo=googlegemini&logoColor=ff8c00&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=ff8c00&labelColor=0d1117" />
@@ -49,7 +65,13 @@ Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de 
   <img src="https://img.shields.io/badge/Apps_Script-0d1117?style=for-the-badge&logo=googleappsscript&logoColor=ff8c00&labelColor=0d1117" />
 </p>
 
-### Fundamentos
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Vinicius-hash61/Vinicius-hash61/2d48a76/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&color=ff8c00&height=50&section=header&text=Fundamentos&fontSize=30&fontColor=ff8c00&animation=twinkling&fontAlignY=50" alt="Fundamentos" />
+</p>
 
 | Conceito | Fórmula |
 |---|---|
@@ -61,13 +83,19 @@ Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de 
 | **Gradiente descendente** | $\theta \leftarrow \theta - \eta\,\nabla_\theta \mathcal{L}(\theta)$ |
 | **Backpropagation** (regra da cadeia) | $\dfrac{\partial \mathcal{L}}{\partial w} = \dfrac{\partial \mathcal{L}}{\partial a}\cdot\dfrac{\partial a}{\partial z}\cdot\dfrac{\partial z}{\partial w}$ |
 | **Teorema de Bayes** | $P(A \mid B) = \dfrac{P(B \mid A)\,P(A)}{P(B)}$ |
-| **Compromisso viés-variância** | $\mathbb{E}\left[(y-\hat{f})^2\right] = \mathrm{Vies}^2 + \mathrm{Var} + \sigma^2$ |
+| **Compromisso viés-variância** | $\mathbb{E}\left[(y-\hat{f})^2\right] = \mathrm{Bias}^2 + \mathrm{Var} + \sigma^2$ |
 | **Aproximação universal** (Cybenko, 1989) | $\forall \varepsilon>0,\ \exists N:\ \left\lvert f(x) - \sum_{i=1}^{N} \alpha_i\,\sigma(w_i^{\top}x + b_i) \right\rvert < \varepsilon$ |
 | **Similaridade do cosseno** (busca em RAG) | $\cos\theta = \dfrac{a \cdot b}{\lVert a \rVert\,\lVert b \rVert}$ |
 | **Atenção** (Vaswani et al., 2017) | $\mathrm{Attention}(Q,K,V) = \mathrm{softmax}\left(\dfrac{QK^{\top}}{\sqrt{d_k}}\right)V$ |
 | **LoRA** (Hu et al., 2021) | $W' = W + \dfrac{\alpha}{r}\,BA,\quad B \in \mathbb{R}^{d \times r},\ A \in \mathbb{R}^{r \times k},\ r \ll \min(d,k)$ |
 
-### Projetos públicos
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Vinicius-hash61/Vinicius-hash61/2d48a76/assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&color=ff8c00&height=50&section=header&text=Projetos%20p%C3%BAblicos&fontSize=30&fontColor=ff8c00&animation=twinkling&fontAlignY=50" alt="Projetos públicos" />
+</p>
 
 | Projeto | O que é |
 |---|---|
@@ -76,9 +104,19 @@ Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de 
 | [malware-simulado-python](https://github.com/Vinicius-hash61/malware-simulado-python) | Simulação educacional de ransomware e keylogger, com análise de defesa |
 | [numerica-app-site](https://github.com/Vinicius-hash61/numerica-app-site) | Site da ferramenta de apuração de ponto |
 
-### Formação
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Vinicius-hash61/Vinicius-hash61/2d48a76/assets/divider.svg" width="100%" alt="" />
+</p>
 
-Ciências Contábeis · PUC Minas
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&color=ff8c00&height=50&section=header&text=Forma%C3%A7%C3%A3o&fontSize=30&fontColor=ff8c00&animation=twinkling&fontAlignY=50" alt="Formação" />
+</p>
+
+<p align="center">Ciências Contábeis · PUC Minas</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Vinicius-hash61&label=VISITAS&color=ff8c00&style=for-the-badge&labelColor=0d1117" />
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:ff8c00&height=100&section=footer" width="100%" />

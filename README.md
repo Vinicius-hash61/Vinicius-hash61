@@ -49,6 +49,24 @@ Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de 
   <img src="https://img.shields.io/badge/Apps_Script-0d1117?style=for-the-badge&logo=googleappsscript&logoColor=ff8c00&labelColor=0d1117" />
 </p>
 
+### Fundamentos
+
+| Conceito | Fórmula |
+|---|---|
+| **Neurônio de McCulloch-Pitts** (1943) | $y = \mathbb{1}\left[\sum_{i} w_i x_i \ge \theta\right]$ |
+| **Perceptron** (Rosenblatt, 1958) | $w \leftarrow w + \eta\,(y-\hat{y})\,x$ |
+| **Sigmoide** | $\sigma(z) = \dfrac{1}{1+e^{-z}}$ |
+| **Softmax** | $\mathrm{softmax}(z_i) = \dfrac{e^{z_i}}{\sum_j e^{z_j}}$ |
+| **Entropia cruzada** | $\mathcal{L} = -\sum_i y_i \log \hat{y}_i$ |
+| **Gradiente descendente** | $\theta \leftarrow \theta - \eta\,\nabla_\theta \mathcal{L}(\theta)$ |
+| **Backpropagation** (regra da cadeia) | $\dfrac{\partial \mathcal{L}}{\partial w} = \dfrac{\partial \mathcal{L}}{\partial a}\cdot\dfrac{\partial a}{\partial z}\cdot\dfrac{\partial z}{\partial w}$ |
+| **Teorema de Bayes** | $P(A \mid B) = \dfrac{P(B \mid A)\,P(A)}{P(B)}$ |
+| **Compromisso viés-variância** | $\mathbb{E}\left[(y-\hat{f})^2\right] = \mathrm{Vies}^2 + \mathrm{Var} + \sigma^2$ |
+| **Aproximação universal** (Cybenko, 1989) | $\forall \varepsilon>0,\ \exists N:\ \left\lvert f(x) - \sum_{i=1}^{N} \alpha_i\,\sigma(w_i^{\top}x + b_i) \right\rvert < \varepsilon$ |
+| **Similaridade do cosseno** (busca em RAG) | $\cos\theta = \dfrac{a \cdot b}{\lVert a \rVert\,\lVert b \rVert}$ |
+| **Atenção** (Vaswani et al., 2017) | $\mathrm{Attention}(Q,K,V) = \mathrm{softmax}\left(\dfrac{QK^{\top}}{\sqrt{d_k}}\right)V$ |
+| **LoRA** (Hu et al., 2021) | $W' = W + \dfrac{\alpha}{r}\,BA,\quad B \in \mathbb{R}^{d \times r},\ A \in \mathbb{R}^{r \times k},\ r \ll \min(d,k)$ |
+
 ### Projetos públicos
 
 | Projeto | O que é |

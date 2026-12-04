@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Vinicius-hash61/Vinicius-hash61/main/assets/matrix-banner.svg" width="100%" alt="Vinicius Silva Elias" />
+  <img src="https://raw.githubusercontent.com/Vinicius-hash61/Vinicius-hash61/main/assets/matrix-banner.svg?v=2" width="100%" alt="Vinicius Silva Elias" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FF41&center=true&vCenter=true&width=640&lines=Agentes+de+IA+e+LLMs;Machine+Learning+e+Fine-tuning;Automa%C3%A7%C3%A3o+de+processos+financeiros;Python+%C2%B7+SQL+%C2%B7+APIs" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF8C00&center=true&vCenter=true&width=640&lines=Agentes+de+IA+e+LLMs;Machine+Learning+e+Fine-tuning;Automa%C3%A7%C3%A3o+de+processos+financeiros;Python+%C2%B7+SQL+%C2%B7+APIs" />
 </p>
 
 <p align="center">Belo Horizonte, MG 🇧🇷</p>
@@ -30,23 +30,23 @@ Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de 
   <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,js,ts,firebase,git&theme=dark" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/OpenAI-0d1117?style=for-the-badge&logo=openai&logoColor=00ff41" />
-  <img src="https://img.shields.io/badge/Gemini-0d1117?style=for-the-badge&logo=googlegemini&logoColor=00ff41" />
-  <img src="https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=00ff41" />
-  <img src="https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=00ff41" />
-  <img src="https://img.shields.io/badge/Hugging_Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=00ff41" />
-  <img src="https://img.shields.io/badge/LoRA-0d1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Fine--tuning-0d1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-0d1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Chroma_DB-0d1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Machine_Learning-0d1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=00ff41" />
-  <img src="https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=00ff41" />
-  <img src="https://img.shields.io/badge/Jupyter-0d1117?style=for-the-badge&logo=jupyter&logoColor=00ff41" />
-  <img src="https://img.shields.io/badge/Power_BI-0d1117?style=for-the-badge&logo=powerbi&logoColor=00ff41" />
-  <img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/REST_APIs-0d1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Apps_Script-0d1117?style=for-the-badge&logo=googleappsscript&logoColor=00ff41" />
+  <img src="https://img.shields.io/badge/OpenAI-0d1117?style=for-the-badge&logo=openai&logoColor=ff8c00&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Gemini-0d1117?style=for-the-badge&logo=googlegemini&logoColor=ff8c00&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=ff8c00&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=ff8c00&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Hugging_Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=ff8c00&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/LoRA-0d1117?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Fine--tuning-0d1117?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/RAG-0d1117?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Chroma_DB-0d1117?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Machine_Learning-0d1117?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=ff8c00&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=ff8c00&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Jupyter-0d1117?style=for-the-badge&logo=jupyter&logoColor=ff8c00&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Power_BI-0d1117?style=for-the-badge&logo=powerbi&logoColor=ff8c00&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/REST_APIs-0d1117?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Apps_Script-0d1117?style=for-the-badge&logo=googleappsscript&logoColor=ff8c00&labelColor=0d1117" />
 </p>
 
 ### Projetos públicos
@@ -63,5 +63,5 @@ Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de 
 Ciências Contábeis · PUC Minas
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00ff41&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:ff8c00&height=100&section=footer" width="100%" />
 </p>

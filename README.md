@@ -11,10 +11,10 @@ Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de 
 
 ### O que eu faço
 
-- 🤖 **Agentes e LLMs:** integração com OpenAI e Gemini via API, agentes com n8n e LangChain
-- ⚙️ **Automação e integrações:** APIs REST, webhooks, Google Apps Script, orquestração de fluxos
-- 📊 **Dados:** SQL, Python, Power BI/DAX, dashboards de acompanhamento
-- 🔐 **Segurança:** laboratórios práticos de pentest e defesa (veja os repositórios abaixo)
+- **Agentes e LLMs:** integração com OpenAI e Gemini via API, agentes com n8n e LangChain
+- **Automação e integrações:** APIs REST, webhooks, Google Apps Script, orquestração de fluxos
+- **Dados:** SQL, Python, Power BI/DAX, dashboards de acompanhamento
+- **Segurança:** laboratórios práticos de pentest e defesa (veja os repositórios abaixo)
 
 ### Stack
 

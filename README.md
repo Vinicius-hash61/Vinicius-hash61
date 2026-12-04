@@ -1,5 +1,12 @@
-<h1 align="center">Vinicius Silva Elias</h1>
-<p align="center"><b>Engenharia de IA · Machine Learning · Agentes · Automação · Dados</b><br>Belo Horizonte, MG 🇧🇷</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Vinicius%20Silva%20Elias&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engenharia%20de%20IA%20%C2%B7%20Machine%20Learning&descAlignY=58&descSize=18" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=640&lines=Agentes+de+IA+e+LLMs;Machine+Learning+e+Fine-tuning;Automa%C3%A7%C3%A3o+de+processos+financeiros;Python+%C2%B7+SQL+%C2%B7+APIs" />
+</p>
+
+<p align="center">Belo Horizonte, MG 🇧🇷</p>
 
 ---
 
@@ -54,3 +61,7 @@ Mais de 4 anos em crédito, cobrança e contas a receber me deram o contexto de 
 ### Formação
 
 Ciências Contábeis · PUC Minas
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
+</p>
